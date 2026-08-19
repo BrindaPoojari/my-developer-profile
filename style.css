@@ -1,0 +1,160 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page */
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #ede9fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Profile Card */
+.profile-card {
+  background: linear-gradient(145deg, #ffffff, #f5f3ff);
+  width: 340px;
+  padding: 32px 24px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Card Hover */
+.profile-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.2);
+}
+
+/* Avatar Container */
+.avatar-container {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+/* Avatar */
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #6366f1;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+/* Avatar Hover */
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+/* Green Status Dot */
+.status-dot {
+  position: absolute;
+  bottom: 3px;
+  right: 3px;
+  width: 18px;
+  height: 18px;
+  background-color: #22c55e;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+/* Name */
+.name {
+  font-size: 1.4rem;
+  color: #1e1b4b;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+/* Title */
+.title {
+  font-size: 0.9rem;
+  color: #4f46e5;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Bio */
+.bio {
+  font-size: 0.875rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+/* Skill Badges */
+.badge {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+/* Badge Hover */
+.badge:hover {
+  background-color: #c7d2fe;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.2);
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+/* GitHub Button */
+.btn-primary {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #3730a3;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(79, 70, 229, 0.3);
+}
+
+/* LinkedIn Button */
+.btn-secondary {
+  background-color: white;
+  color: #3730a3;
+  border: 1px solid #a5b4fc;
+}
+
+.btn-secondary:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  transform: translateY(-3px);
+}
